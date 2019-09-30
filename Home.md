@@ -1,1 +1,1 @@
-[How to import the user management into an existing project](https://github.com/stephan1827/mappView-User/blob/master/Logical/UserManagement/HowToImport.pdf)
+[How to import the user management into an existing project](https://github.com/stephan1827/mappView-File-Explorer/blob/master/Logical/mappFileExplorer/HowToImport.pdf)
