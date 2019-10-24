@@ -15,7 +15,7 @@ The sample consists of three tasks and a mappView sample page. The task FileExpl
 * Delete one or all files or folders
 * Create a new folder
 
-The task uses an interface to communicate with the outside worlds that can also be used to interact with other tasks. Since there are two sides in the file explorer most data exists twice. The structure looks as follows:
+The task uses an interface to communicate with the outside world that can also be used to interact with other tasks. Since there are two sides in the file explorer most data exists twice. The structure looks as follows:
 
 	EXPL
 	* CMD		Used to trigger commands like copy, delete, create, ... A command is triggered by setting it to true, when the command is finished the task will reset the command. This indicates that the command is finished. Do not change any parameters or set another command until the previous command is finished. 
