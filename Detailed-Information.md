@@ -50,10 +50,13 @@ The task uses an interface to communicate with the outside worlds that can also 
 ## Pre-Configuration
 The sample can be pre-configured through the following constants located in mappFileExplorer->ExplorerVariables.var
 
-	DIR_PATH_SIZE 	Maximum length for the complete path
-	ITEM_LIST_NUM 	Maximum number if files and folders that can be listed
-	MAX_ITEM_SIZE 	Maximum length for a file or folder name
-	DEVICE_LIST   	List if predefined devices
+| Constant | Text |
+|---|---|
+| EXPL_DIR_PATH_LENGTH | Maximum length for the complete path |
+| EXPL_LIST_NUM | Maximum number if files and folders that can be listed |
+| EXPL_ITEM_LENGTH | Maximum length for a file or folder name |
+| EXPL_SIZE_LENGTH | Maximum length for the file size information |
+| EXPL_DEVICE_LIST | List if predefined devices |
 
 <a name="Post-Configuration"></a>
 ## Configuration at runtime
