@@ -39,12 +39,12 @@ The task uses an interface to communicate with the outside worlds that can also 
 	  * item_selected		File or folder that is selected in mappView
 	  * enable_copy_delete		Enables/Disables the buttons to copy or delete a file
 	  * enable_refresh_create	Enables/Disables the buttons to create or refresh a folder
-	  * double_click_dir_change	Helper variable to detect double click on itelm list
+	  * double_click_dir_change	Helper variable to detect double click on item list
 	  * device_list			Same information as PAR->device_list but formatted for mappView  
 	* ERR		Information about errors
 	  * text	Error text
 	  * no		Error number
-	  * state	State where the error occured
+	  * state	State where the error occurred
 
 <a name="Pre-Configuration"></a>
 ## Pre-Configuration
@@ -102,7 +102,7 @@ The sample generates the following list of error messages. All other error numbe
 
 #### Version 0.5
 - Main task ported to structure text
-- Allow oversized names for files and folders
+- Allow over sized names for files and folders
 - Fixed variables types
 - Applied python naming convention to all code
 
