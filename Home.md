@@ -14,37 +14,152 @@ The sample consists of three tasks and a mappView sample page. The task FileExpl
 * Copy one or all files or folders
 * Delete one or all files or folders
 * Create a new folder
+* Rename file or folder
 
 The task uses an interface to communicate with the outside world that can also be used to interact with other tasks. Since there are two sides in the file explorer most data exists twice. The structure looks as follows:
 
-	EXPL
-	* CMD		Used to trigger commands like copy, delete, create, ... A command is triggered by setting it to true, when the command is finished the task will reset the command. This indicates that the command is finished. Do not change any parameters or set another command until the previous command is finished. 
-	  * refresh 	Read files and folder information
-	  * dir_change 	Change to the folder name stored in PAR->dir_name
-	  * dir_create 	Create new folder
-	  * copy 	Copy selected file or folder
-	  * copyall 	Copy all files and folders
-	  * delete 	Delete file or folder
-	* PAR 			Parameters
-	  * device_active 	The device name that is currently used, see constant definition below
-	  * device_list 	List of all available devices name that can be used, see constant definition below
-	  * item_filter 	Only files and folders that fit this pattern will be listed
-	  * dir_name 		Folder name used with the command dir_create
-	  * dir_path 		Complete folder path 
-	* DAT		File and folder information
-	  * item_list	List of files and folders
-	  * item_size	File size
-	  * item_num	Number of files and folders
-	* VIS				Data specific for the visualization
-	  * item_selected		File or folder that is selected in mappView
-	  * enable_copy_delete		Enables/Disables the buttons to copy or delete a file
-	  * enable_refresh_create	Enables/Disables the buttons to create or refresh a folder
-	  * double_click_dir_change	Helper variable to detect double click on item list
-	  * device_list			Same information as PAR->device_list but formatted for mappView  
-	* ERR		Information about errors
-	  * text	Error text
-	  * no		Error number
-	  * state	State where the error occurred
+<table>
+  <tr>
+    <td width=100>Level 1</td>
+    <td>Level 2</td>
+    <td>Level Description</td>
+  </tr>
+  <tr style="font-weight:bold">
+    <th>CMD</th>
+    <td colspan="3">Used to trigger commands like copy, delete, create, ... A command is triggered by setting it to true, when the command is finished the task will reset the command. This indicates that the command is finished. Do not change any parameters or set another command until the previous command is finished.</td>
+  </tr>
+  <tr>
+   <td></td>
+   <td>refresh</td>
+   <td colspan="3">Read files and folder information</td>
+  </tr>
+  <tr>
+   <td></td>
+   <td>dir_change</td>
+   <td colspan="3">Change to the folder name stored in PAR->dir_name</td>
+  </tr>
+   <tr>
+   <td></td>
+   <td>dir_create</td>
+   <td colspan="3">Create new folder</td>
+  </tr>
+   <tr>
+   <td></td>
+   <td>copy</td>
+   <td colspan="3">Copy selected file or folder</td>
+  </tr>
+   <tr>
+   <td></td>
+   <td>copyall</td>
+   <td colspan="3">Copy all files and folders</td>
+  </tr>
+   <tr>
+   <td></td>
+   <td>delete</td>
+   <td colspan="3">Delete file or folder</td>
+  </tr>
+   <tr>
+   <td></td>
+   <td>rename</td>
+   <td colspan="3">Rename file or folder</td>
+  </tr>
+    <th> PAR </th>
+    <td colspan="3">Parameters like item filter, directory path, ...</td>
+  </tr>
+   <tr>
+   <td></td>
+   <td>device_active</td>
+   <td colspan="3">Active device name</td>
+  </tr>
+   <tr>
+   <td></td>
+   <td>device_list</td>
+   <td colspan="3">List of all available devices name that can be used, see constant definition below.</td>
+  </tr>
+   <tr>
+   <td></td>
+   <td>item_filter</td>
+   <td colspan="3">Only files and folders that fit this pattern will be listed</td>
+  </tr>
+    <tr>
+   <td></td>
+   <td>new_name</td>
+   <td colspan="3">Use with command rename and directory create</td>
+  </tr>
+    <tr>
+   <td></td>
+   <td>dir_path</td>
+   <td colspan="3">Complete folder path</td>
+  </tr>	
+  <tr>
+    <th> DAT </th>
+    <td colspan="3">File and folder information</td>
+  </tr>  
+  <tr>
+   <td></td>
+   <td>item_list</td>
+   <td colspan="3">List of files and folders</td>
+  </tr>
+  <tr>
+   <td></td>
+   <td>item_size</td>
+   <td colspan="3">File size</td>
+  </tr>
+  <tr>
+   <td></td>
+   <td>item_num</td>
+   <td colspan="3">Number of files and folders</td>
+  </tr>    
+  <tr>
+    <th> VIS </th>
+    <td colspan="3">Data specific for the visualization.</td>
+  </tr>       
+  <tr>
+   <td></td>
+   <td>item_selected</td>
+   <td colspan="3">File or folder that is selected in mappView</td>
+  </tr>
+  <tr>
+   <td></td>
+   <td>enable_copy_delete</td>
+   <td colspan="3">Enables/Disables the buttons to copy or delete a file</td>
+  </tr>
+  <tr>
+   <td></td>
+   <td>enable_refresh_create</td>
+   <td colspan="3">Enables/Disables the buttons to create or refresh a folder</td>
+  </tr>
+  <tr>
+   <td></td>
+   <td>double_click_dir_change</td>
+   <td colspan="3">Helper variable to detect double click on item list</td>
+  </tr>
+  <tr>
+   <td></td>
+   <td>device_list</td>
+   <td colspan="3">Same information as PAR->device_list but formatted for mappView</td>
+  </tr>
+   <tr>
+    <th> ERR </th>
+    <td colspan="3">Information about errors</td>
+  </tr>
+   <tr>
+   <td></td>
+   <td>no</td>
+   <td colspan="3">Error number</td>
+  </tr>
+  <tr>
+   <td></td>
+   <td>state</td>
+   <td colspan="3">State where the error occurred</td>
+  </tr>
+  <tr>
+   <td></td>
+   <td>text</td>
+   <td colspan="3">Error text</td>
+  </tr>
+
+</table>
 
 <a name="Pre-Configuration"></a>
 ## Pre-Configuration
@@ -56,7 +171,7 @@ The sample can be pre-configured through the following constants located in mapp
 | EXPL_LIST_NUM | 100 | Maximum number if files and folders that can be listed |
 | EXPL_ITEM_LENGTH | 50 | Maximum length for a file or folder name |
 | EXPL_SIZE_LENGTH | 15 | Maximum length for the file size information |
-| EXPL_DEVICE_LIST | 4 | List if predefined devices |
+| EXPL_DEVICE_LIST | USER,SYSTEM,USB_DEVICE,NET_DEVICE | List if predefined devices |
 
 <a name="Post-Configuration"></a>
 ## Configuration at runtime
@@ -90,6 +205,11 @@ The sample generates the following list of error messages. All other error numbe
 
 <a name="Revision-History"></a>
 ## Revision History
+
+#### Version 0.7
+- New function rename file or folder
+- Fixed memory leak when last entry in list is used
+- Code optimizations
 
 #### Version 0.6
 - Changed upper limit of USB polling interval
