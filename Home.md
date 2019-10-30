@@ -179,14 +179,14 @@ The sample can be pre-configured through the following constants located in mapp
 <img align="right" src="https://github.com/stephan1827/mappView-File-Explorer/blob/master/Logical/mappView/Resources/Media/screenshot_cfg.png" alt="" width="400"/>
 
 The following settings can be changed during runtime for USB and network connection. For details about the network settings see the Automation Help (6bc04f87-a564-42fe-be38-060045eb83d6).
-<br/><br/><br/><br/>
+<br/><br/><br/>
 
 <a name="Limitations"></a>
 ## Limitations
-* The sample is not yet multi client capable.
-* There is no extra message box when files or folders are deleted.
+* The sample is not multi client capable.
 * The network needs up to two minutes to time out if the share is not available. This time must also be considered when the server address is corrected. Even in this case it can take a few minutes to connect to the correct server.
 * USB and network connection does not work when the target is in simulation mode
+<br/><br/><br/><br/>
 
 <a name="Errors"></a>
 ## Error messages
