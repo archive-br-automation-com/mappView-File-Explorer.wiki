@@ -16,7 +16,7 @@ The sample consists of three tasks and a mappView sample page. The task FileExpl
 * Create a new folder
 * Rename file or folder
 
-The task uses an interface to communicate with the outside world that can also be used to interact with other tasks. Since there are two sides in the file explorer most data exists twice. The structure looks as follows:
+The task uses a variable structure to communicate with the outside world that can also be used to interact with other tasks. Since there are two sides in the file explorer most data exists twice. The structure looks as follows:
 
 <table>
   <tr>
