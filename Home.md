@@ -15,6 +15,7 @@ The sample consists of three tasks and a mappView sample page. The task FileExpl
 * Delete one or all files or folders
 * Create a new folder
 * Rename file or folder
+* View files
 
 The task uses a variable structure to communicate with the outside world that can also be used to interact with other tasks. Since there are two sides in the file explorer most data exists twice. The structure looks as follows:
 
@@ -74,7 +75,7 @@ The task uses a variable structure to communicate with the outside world that ca
    <tr>
    <td></td>
    <td>device_list</td>
-   <td colspan="3">List of all available devices name that can be used, see constant definition below.</td>
+   <td colspan="3">List of all available devices name that can be used, see constant definition below</td>
   </tr>
    <tr>
    <td></td>
@@ -121,17 +122,27 @@ The task uses a variable structure to communicate with the outside world that ca
   </tr>
   <tr>
    <td></td>
-   <td>enable_copy_delete</td>
-   <td colspan="3">Enables/Disables the buttons to copy or delete a file</td>
+   <td>enable_button_set_1</td>
+   <td colspan="3">Enables/Disables the buttons where at least on entry is required like copy, delete or view</td>
   </tr>
   <tr>
    <td></td>
-   <td>enable_refresh_create</td>
-   <td colspan="3">Enables/Disables the buttons to create or refresh a folder</td>
+   <td>enable_button_set_2</td>
+   <td colspan="3">Enables/Disables the buttons like refresh or create directory</td>
   </tr>
   <tr>
    <td></td>
-   <td>double_click_dir_change</td>
+   <td>view_file_path</td>
+   <td colspan="3">Full path for web widget to view file</td>
+  </tr>
+  <tr>
+   <td></td>
+   <td>view_file</td>
+   <td colspan="3">Opens the fly out window to view a file</td>
+  </tr>
+  <tr>
+   <td></td>
+   <td>double_click_event</td>
    <td colspan="3">Helper variable to detect double click on item list</td>
   </tr>
   <tr>
@@ -172,6 +183,7 @@ The sample can be pre-configured through the following constants located in mapp
 | EXPL_ITEM_LENGTH | 50 | Maximum length for a file or folder name |
 | EXPL_SIZE_LENGTH | 15 | Maximum length for the file size information |
 | EXPL_DEVICE_LIST | USER,SYSTEM,USB_DEVICE,NET_DEVICE | List if predefined devices |
+| EXPL_VIEW_FILTER | csv, xml, bmp, jpg, txt | Files extensions than can be used with the view command. Filter is case sensitive. |
 
 <a name="Post-Configuration"></a>
 ## Configuration at runtime
@@ -205,6 +217,9 @@ The sample generates the following list of error messages. All other error numbe
 
 <a name="Revision-History"></a>
 ## Revision History
+
+#### Version 0.9
+- Added function to view files by double click or command
 
 #### Version 0.8
 - Added function for generating list box data provider
