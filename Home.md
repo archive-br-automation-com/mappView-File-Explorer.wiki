@@ -182,7 +182,8 @@ The sample can be pre-configured through the following constants located in mapp
 | EXPL_LIST_NUM | 100 | Maximum number if files and folders that can be listed |
 | EXPL_ITEM_LENGTH | 50 | Maximum length for a file or folder name |
 | EXPL_SIZE_LENGTH | 15 | Maximum length for the file size information |
-| EXPL_DEVICE_LIST | USER,SYSTEM,USB_DEVICE,NET_DEVICE | List if predefined devices |
+| EXPL_UPLOAD_DOWNLOAD_SIZE | 500000 | Maximum size of files that can be uploaded or downloaded |
+| EXPL_DEVICE_LIST | USER,SYSTEM,<br/>USB_DEVICE,NET_DEVICE | List if predefined devices |
 | EXPL_VIEW_FILTER | csv, xml, bmp, jpg, txt | Files extensions than can be used with the view command. Filter is case sensitive. |
 
 <a name="Post-Configuration"></a>
@@ -191,14 +192,14 @@ The sample can be pre-configured through the following constants located in mapp
 <img align="right" src="https://github.com/stephan1827/mappView-File-Explorer/blob/master/Logical/mappView/Resources/Media/screenshot_cfg.png" alt="" width="400"/>
 
 The following settings can be changed during runtime for USB and network connection. For details about the network settings see the Automation Help (6bc04f87-a564-42fe-be38-060045eb83d6).
-<br/><br/><br/>
+<br/><br/>
 
 <a name="Limitations"></a>
 ## Limitations
 * The sample is not multi client capable.
 * The network needs up to two minutes to time out if the share is not available. This time must also be considered when the server address is corrected. Even in this case it can take a few minutes to connect to the correct server.
 * USB and network connection does not work when the target is in simulation mode
-<br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/>
 
 <a name="Errors"></a>
 ## Error messages
@@ -214,6 +215,16 @@ The sample generates the following list of error messages. All other error numbe
 | 50201 | ERR_DIR_EXCEEDS_MAX | Directory name exceeds maximum length | Increase value of MAX_ITEM_SIZE |
 | 50202 | ERR_PATH_EXCEEDS_MAX | Directory path exceeds maximum length| Increase value of DIR_PATH_SIZE |
 | 50203 | ERR_PATH_CRITICAL | Directory path critical error | Increase value of DIR_PATH_SIZE |	
+| 50300 | ERR_MEM_ALLOC | Memory allocation for file upload and download failed | |	
+| 50310 | ERR_MEM_DOWNLOAD | Size of download file exceeds maximum | Increase value of ERR_MEM_ALLOC |	
+| 50320 | ERR_TIMEOUT_DOWNLOAD | Download response timed out | This error occurs with Microsoft Edge and Internet Explorer. Use Chrome or Firefox instead |	
+| 50330 | ERR_DIR_DOWNLOAD | Directories can not be downloaded | Directory download is not supported |	
+| 50400 | ERR_SIZE_NAME_UPLOAD | Can not find filename in upload response | Create an issue and attach file |	
+| 50401 | ERR_POS_NAME_UPLOAD | Can not determine end of filename in upload response | Create an issue and attach file |	
+| 50402 | ERR_LEN_NAME_UPLOAD | Filename is too long in upload response | Reduce file name to 100 characters |	
+| 50403 | ERR_POS_DATA_UPLOAD | Can not find data in upload response | Create an issue and attach file |	
+| 50404 | ERR_SIZE_DATA_UPLOAD | Can not determine end of data in upload response | Create an issue and attach file |	
+| 50410 | ERR_MEM_UPLOAD | Size of upload file exceeds maximum size | Create an issue and attach file |	
 
 <a name="Revision-History"></a>
 ## Revision History
