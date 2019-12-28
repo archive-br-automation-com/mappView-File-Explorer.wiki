@@ -184,7 +184,7 @@ The sample can be pre-configured through the following constants located in mapp
 | EXPL_SIZE_LENGTH | 15 | Maximum length for the file size information |
 | EXPL_UPLOAD_DOWNLOAD_SIZE | 500000 | Maximum size of files that can be uploaded or downloaded |
 | EXPL_DEVICE_LIST | USER,SYSTEM,<br/>USB_DEVICE,NET_DEVICE | List if predefined devices |
-| EXPL_VIEW_FILTER | csv, xml, bmp, jpg, txt | Files extensions than can be used with the view command. Filter is case sensitive. |
+| EXPL_VIEW_FILTER | csv, xml, bmp, jpg, txt | File extensions that can be used with the view command. The filter is case sensitive. |
 
 <a name="Post-Configuration"></a>
 ## Configuration at runtime
@@ -216,7 +216,7 @@ The sample generates the following list of error messages. All other error numbe
 | 50202 | ERR_PATH_EXCEEDS_MAX | Directory path exceeds maximum length| Increase value of DIR_PATH_SIZE |
 | 50203 | ERR_PATH_CRITICAL | Directory path critical error | Increase value of DIR_PATH_SIZE |	
 | 50300 | ERR_MEM_ALLOC | Memory allocation for file upload and download failed | |	
-| 50310 | ERR_MEM_DOWNLOAD | Size of download file exceeds maximum | Increase value of ERR_MEM_ALLOC |	
+| 50310 | ERR_MEM_DOWNLOAD | Size of download file exceeds maximum | Increase value of REC_UPLOAD_DOWNLOAD_SIZE |	
 | 50320 | ERR_TIMEOUT_DOWNLOAD | Download response timed out | This error occurs with Microsoft Edge and Internet Explorer. Use Chrome or Firefox instead |	
 | 50330 | ERR_DIR_DOWNLOAD | Directories can not be downloaded | Directory download is not supported |	
 | 50400 | ERR_SIZE_NAME_UPLOAD | Can not find filename in upload response | Create an issue and attach file |	
