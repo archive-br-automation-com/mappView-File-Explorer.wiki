@@ -229,6 +229,11 @@ The sample generates the following list of error messages. All other error numbe
 <a name="Revision-History"></a>
 ## Revision History
 
+#### Version 1.0
+- Added support for file download over mappView
+- Added support for file upload over mappView
+- Code cleanup
+
 #### Version 0.9
 - Added function to view files by double click or command
 
