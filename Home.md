@@ -17,6 +17,8 @@ The sample consists of three tasks and a mappView sample page. The task FileExpl
 * Rename file or folder
 * View files
 
+When uploading or copying a single file that exists on the target an additional message box will ask if the file should be overwritten. However, the copyall command will overwrite all existing files without asking.
+
 The task uses a variable structure to communicate with the outside world that can also be used to interact with other tasks. Since there are two sides in the file explorer most data exists twice. The structure looks as follows:
 
 <table>
@@ -52,7 +54,7 @@ The task uses a variable structure to communicate with the outside world that ca
    <tr>
    <td></td>
    <td>copyall</td>
-   <td colspan="3">Copy all files and folders</td>
+   <td colspan="3">Copy all files and folders. The command will overwrite all existing files on the target.</td>
   </tr>
    <tr>
    <td></td>
@@ -228,6 +230,12 @@ The sample generates the following list of error messages. All other error numbe
 
 <a name="Revision-History"></a>
 ## Revision History
+
+#### Version 1.1
+- Fixed file open click event
+- Added support multiple USB sticks
+- Added message box when uploading or copying file that exists on target
+- Fixed button rename is not disabled when command is running
 
 #### Version 1.0
 - Added support for file download over mappView
