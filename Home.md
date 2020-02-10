@@ -176,7 +176,8 @@ The task uses a variable structure to communicate with the outside world that ca
 
 <a name="Pre-Configuration"></a>
 ## Pre-Configuration
-The sample can be pre-configured through the following constants located in mappFileExplorer->ExplorerVariables.var
+The sample can be pre-configured through the following constants located in 
+mappFileExplorer->ExplorerVariables.var
 
 | Constant | Default | Text |
 |---|---|---|
