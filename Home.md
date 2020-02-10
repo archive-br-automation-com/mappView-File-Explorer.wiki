@@ -226,7 +226,7 @@ The sample generates the following list of error messages. All other error numbe
 | 50402 | ERR_LEN_NAME_UPLOAD | Filename is too long in upload response | Reduce file name to 100 characters |	
 | 50403 | ERR_POS_DATA_UPLOAD | Can not find data in upload response | Create an issue and attach file |	
 | 50404 | ERR_SIZE_DATA_UPLOAD | Can not determine end of data in upload response | Create an issue and attach file |	
-| 50410 | ERR_MEM_UPLOAD | Size of upload file exceeds maximum size | Create an issue and attach file |	
+| 50410 | ERR_MEM_UPLOAD | Size of upload file exceeds maximum size | Increase constant EXPL_UPLOAD_DOWNLOAD_SIZE |	
 
 <a name="Revision-History"></a>
 ## Revision History
