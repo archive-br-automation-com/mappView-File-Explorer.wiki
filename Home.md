@@ -245,7 +245,7 @@ The sample generates the following list of error messages. All other error numbe
 
 <a name="Revision-History"></a>
 ## Revision History
-Version 1.3
+#### Version 1.3
 - Code cleanup
 - UI Tweaks
 - Added file device memory information
