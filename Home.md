@@ -114,6 +114,18 @@ The task uses a variable structure to communicate with the outside world that ca
    <td colspan="3">Number of files and folders</td>
   </tr>    
   <tr>
+  <tr>
+   <td></td>
+   <td>device_free</td>
+   <td colspan="3">Free memory on device</td>
+  </tr>    
+  <tr>
+  <tr>
+   <td></td>
+   <td>device_mem</td>
+   <td colspan="3">Total memory on device</td>
+  </tr>    
+  <tr>
     <th> VIS </th>
     <td colspan="3">Data specific for the visualization.</td>
   </tr>       
@@ -201,7 +213,9 @@ The following settings can be changed during runtime for USB and network connect
 ## Limitations
 * The sample is not multi client capable.
 * The network needs up to two minutes to time out if the share is not available. This time must also be considered when the server address is corrected. Even in this case it can take a few minutes to connect to the correct server.
+* Device memory information does not work on network devices
 * USB and network connection does not work when the target is in simulation mode
+* Memory information at the moment only shows total memory correct below 4GB
 <br/><br/><br/>
 
 <a name="Errors"></a>
@@ -231,6 +245,17 @@ The sample generates the following list of error messages. All other error numbe
 
 <a name="Revision-History"></a>
 ## Revision History
+Version 1.3
+- Code cleanup
+- UI Tweaks
+- Added file device memory information
+- Added current directory entry to be compatible with network shares
+- Change from static IP to DHCP
+- Fixed filter text field and button is disabled when no files are visible
+- Fixed file size calculation
+- Fixed ReplaceString function call
+- Fixed error is not showing up in wait state
+- Fixed dir read and file write error is not reported
 
 #### Version 1.2
 - Fixed download not working when downloading the same file again
