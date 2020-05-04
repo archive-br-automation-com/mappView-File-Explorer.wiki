@@ -213,9 +213,9 @@ The following settings can be changed during runtime for USB and network connect
 ## Limitations
 * The sample is not multi client capable.
 * The network needs up to two minutes to time out if the share is not available. This time must also be considered when the server address is corrected. Even in this case it can take a few minutes to connect to the correct server.
-* Device memory information does not work on network devices
-* USB and network connection does not work when the target is in simulation mode
-* Memory information at the moment only shows total memory correct below 4GB
+* Device memory information does not work on network devices.
+* USB and network connection does not work when the target is in simulation mode.
+* Memory information at the moment only shows total memory correct below 4GB.
 <br/><br/><br/>
 
 <a name="Errors"></a>
