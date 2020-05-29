@@ -15,6 +15,8 @@ The sample consists of three tasks and a mappView sample page. The task FileExpl
 * Delete one or all files or folders
 * Create a new folder
 * Rename file or folder
+* Download files and folders
+* Upload files
 * View files
 
 When uploading or copying a single file that exists on the target an additional message box will ask if the file should be overwritten. However, the copyall command will overwrite all existing files without asking.
@@ -64,7 +66,17 @@ The task uses a variable structure to communicate with the outside world that ca
    <tr>
    <td></td>
    <td>rename</td>
-   <td colspan="3">Rename file or folder</td>
+   <td colspan="3">Rename a file or folder</td>
+  </tr>
+   <tr>
+   <td></td>
+   <td>download</td>
+   <td colspan="3">Download a file or folder</td>
+  </tr>
+   <tr>
+   <td></td>
+   <td>upload</td>
+   <td colspan="3">Upload a filer</td>
   </tr>
     <th> PAR </th>
     <td colspan="3">Parameters like item filter, directory path, ...</td>
@@ -156,6 +168,36 @@ The task uses a variable structure to communicate with the outside world that ca
   </tr>
   <tr>
    <td></td>
+   <td>download_file_url</td>
+   <td colspan="3">File upload and download url</td>
+  </tr>
+  <tr>
+   <td></td>
+   <td>upload_overwrite_request</td>
+   <td colspan="3">Show message box to overwrite file</td>
+  </tr>
+ <tr>
+   <td></td>
+   <td>upload_overwrite_response</td>
+   <td colspan="3">Response from message box overwrite file</td>
+  </tr>
+ <tr>
+   <td></td>
+   <td>upload_overwrite_response</td>
+   <td colspan="3">Response from message box overwrite file</td>
+  </tr>
+  <tr>
+   <td></td>
+   <td>reload_upload</td>
+   <td colspan="3">Reload upload button</td>
+  </tr>
+  <tr>
+   <td></td>
+   <td>device_list</td>
+   <td colspan="3">Same information as PAR->device_list but formatted for mappView</td>
+  </tr>
+ <tr>
+   <td></td>
    <td>double_click_event</td>
    <td colspan="3">Helper variable to detect double click on item list</td>
   </tr>
@@ -178,12 +220,14 @@ The task uses a variable structure to communicate with the outside world that ca
    <td>state</td>
    <td colspan="3">State where the error occurred</td>
   </tr>
-  <tr>
-   <td></td>
-   <td>text</td>
-   <td colspan="3">Error text</td>
+   <tr>
+    <th> status_no </th>
+    <td colspan="3">Shows the status as number</td>
   </tr>
-
+   <tr>
+    <th> status_text </th>
+    <td colspan="3">Shows the status as text</td>
+  </tr>
 </table>
 
 <a name="Pre-Configuration"></a>
@@ -235,7 +279,7 @@ The sample generates the following list of error messages. All other error numbe
 | 50300 | ERR_MEM_ALLOC | Memory allocation for file upload and download failed | |	
 | 50310 | ERR_MEM_DOWNLOAD | Size of download file exceeds maximum | Increase value of REC_UPLOAD_DOWNLOAD_SIZE |	
 | 50320 | ERR_TIMEOUT_DOWNLOAD | Download response timed out | This error occurs with Microsoft Edge and Internet Explorer. Use Chrome or Firefox instead |	
-| 50330 | ERR_DIR_DOWNLOAD | Directories can not be downloaded | Directory download is not supported |	
+| 50331 | ERR_DIR_DOWNLOAD_INVALID| This is not a valid directory for downloading | |	
 | 50400 | ERR_SIZE_NAME_UPLOAD | Can not find filename in upload response | Create an issue and attach file |	
 | 50401 | ERR_POS_NAME_UPLOAD | Can not determine end of filename in upload response | Create an issue and attach file |	
 | 50402 | ERR_LEN_NAME_UPLOAD | Filename is too long in upload response | Reduce file name to 100 characters |	
@@ -244,6 +288,11 @@ The sample generates the following list of error messages. All other error numbe
 | 50410 | ERR_MEM_UPLOAD | Size of upload file exceeds maximum size | Increase constant EXPL_UPLOAD_DOWNLOAD_SIZE |	
 
 <a name="Revision-History"></a>
+## Revision History
+#### Version 1.4
+- Added support for folder download
+- Renamed status to status_text and added status_no to show busy state and error numbers
+
 ## Revision History
 #### Version 1.3
 - Code cleanup
