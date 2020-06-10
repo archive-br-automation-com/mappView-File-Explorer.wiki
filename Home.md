@@ -276,6 +276,7 @@ The sample generates the following list of error messages. All other error numbe
 | 50201 | ERR_DIR_EXCEEDS_MAX | Directory name exceeds maximum length | Increase value of MAX_ITEM_SIZE |
 | 50202 | ERR_PATH_EXCEEDS_MAX | Directory path exceeds maximum length| Increase value of DIR_PATH_SIZE |
 | 50203 | ERR_PATH_CRITICAL | Directory path critical error | Increase value of DIR_PATH_SIZE |	
+| 50204 | ERR_PATH_RECURSIVE| Can not copy directory into itself | Choose another directory |	
 | 50300 | ERR_MEM_ALLOC | Memory allocation for file upload and download failed | |	
 | 50310 | ERR_MEM_DOWNLOAD | Size of download file exceeds maximum | Increase value of REC_UPLOAD_DOWNLOAD_SIZE |	
 | 50320 | ERR_TIMEOUT_DOWNLOAD | Download response timed out | This error occurs with Microsoft Edge and Internet Explorer. Use Chrome or Firefox instead |	
@@ -289,11 +290,16 @@ The sample generates the following list of error messages. All other error numbe
 
 <a name="Revision-History"></a>
 ## Revision History
+
+#### Version 1.5
+- Update USB helper task
+- Update NET helper task
+- Prevent user from copying directories recursively
+
 #### Version 1.4
 - Added support for folder download
 - Renamed status to status_text and added status_no to show busy state and error numbers
 
-## Revision History
 #### Version 1.3
 - Code cleanup
 - UI Tweaks
