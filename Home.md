@@ -19,7 +19,7 @@ The sample consists of three tasks and a mappView sample page. The task FileExpl
 * Upload files
 * View files
 
-When uploading or copying a single file that exists on the target an additional message box will ask if the file should be overwritten. However, the copyall command will overwrite all existing files without asking.
+When uploading or copying a single file that exists on the target an additional message box will ask if the file should be overwritten. However, the copyall command will overwrite all existing files without asking. The upload and download functions have their limits and are meant from small file sizes. Since the upload and download buffer is taken from the PLC memory larger files are only possible when enough memory is available.
 
 The task uses a variable structure to communicate with the outside world that can also be used to interact with other tasks. Since there are two sides in the file explorer most data exists twice. The structure looks as follows:
 
@@ -241,7 +241,7 @@ mappFileExplorer->ExplorerVariables.var
 | EXPL_LIST_NUM | 100 | Maximum number if files and folders that can be listed |
 | EXPL_ITEM_LENGTH | 50 | Maximum length for a file or folder name |
 | EXPL_SIZE_LENGTH | 15 | Maximum length for the file size information |
-| EXPL_UPLOAD_DOWNLOAD_SIZE | 500000 | Maximum size of files that can be uploaded or downloaded |
+| EXPL_UPLOAD_DOWNLOAD_SIZE | 500000 | Maximum size of files that can be uploaded or downloaded. Keep in mind that this amount will be take away from the PLC memory, increase with care! |
 | EXPL_DEVICE_LIST | USER,SYSTEM,<br/>USB_DEVICE,NET_DEVICE | List if predefined devices |
 | EXPL_VIEW_FILTER | csv, xml, bmp, jpg, txt | File extensions that can be used with the view command. The filter is case sensitive. |
 
